@@ -1,6 +1,16 @@
 # IntelliFence  
 ## Public Safety and Monitoring System
 
+<p align="center">
+  <img alt="React" src="https://img.shields.io/badge/React-19-20232A?style=flat-square&logo=react&logoColor=61DAFB">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
+  <img alt="Express" src="https://img.shields.io/badge/Express-5-000000?style=flat-square&logo=express&logoColor=white">
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
+  <img alt="Socket.IO" src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white">
+  <img alt="Licence MIT" src="https://img.shields.io/badge/licence-MIT-3DA639?style=flat-square">
+</p>
+
 ---
 
 ## Overview
@@ -222,7 +232,7 @@ DELETE /zones/:id
 
 ---
 
-##Database Entities
+## Database Entities
 Users
 Roles
 Safety Sessions
@@ -233,7 +243,7 @@ Alerts
 
 ---
 
-###Security Features
+### Security Features
 JWT-based authentication
 Role-based authorization
 Secure API middleware
@@ -243,15 +253,7 @@ Protected administrative access
 
 ---
 
-###Team Responsibilities
-Backend Lead — API development, database design, incident system
-Real-Time Engineer — WebSockets, geo-fencing logic, event handling
-Frontend Developer 1 — Authority monitoring dashboard
-Frontend Developer 2 — Public user portal
-
----
-
-###Analytics & Reporting
+### Analytics & Reporting
 Active users overview
 Incident frequency analysis
 Response time tracking
@@ -259,7 +261,7 @@ Zone-based safety insights
 
 ---
 
-###Future Enhancements
+### Future Enhancements
 Dedicated mobile application
 Offline emergency fallback
 Multi-language accessibility
@@ -268,12 +270,12 @@ Predictive safety analytics
 
 ---
 
-###License
+### License
 Developed for academic and hackathon purposes under Smart India Hackathon (SIH25002) guidelines.
 
 ---
 
-###Acknowledgment
+### Acknowledgment
 IntelliFence is developed as part of Smart India Hackathon to demonstrate scalable digital infrastructure for improving public safety monitoring and emergency response systems.
 
 ---
